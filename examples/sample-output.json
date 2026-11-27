@@ -1,0 +1,122 @@
+[
+  {
+    "packageId": "OpenAI",
+    "title": "OpenAI",
+    "version": "2.15.0",
+    "description": "The official .NET library for the OpenAI service API.",
+    "url": "https://www.nuget.org/packages/OpenAI",
+    "installCommand": "dotnet add package OpenAI",
+    "totalDownloads": 101643731,
+    "versionCount": 31,
+    "verifiedOwner": true,
+    "owners": [
+      "OpenAIOfficial"
+    ],
+    "authors": [
+      "OpenAI"
+    ],
+    "packageTypes": [
+      "Dependency"
+    ],
+    "tags": [
+      "OpenAI",
+      "openai-dotnet",
+      "ChatGPT",
+      "Dall-E"
+    ],
+    "projectUrl": "https://github.com/openai/openai-dotnet/tree/OpenAI_2.15.0",
+    "repositoryUrl": "https://github.com/openai/openai-dotnet/tree/OpenAI_2.15.0",
+    "license": "MIT",
+    "licenseUrl": "https://www.nuget.org/packages/OpenAI/2.15.0/license",
+    "lastPublished": "2026-11-05",
+    "targetFrameworks": [
+      "net10.0",
+      "net8.0",
+      ".NETStandard2.0"
+    ],
+    "deprecated": false,
+    "deprecationReasons": [],
+    "hasVulnerabilities": false,
+    "iconUrl": "https://api.nuget.org/v3-flatcontainer/openai/2.15.0/icon",
+    "query": "openai"
+  },
+  {
+    "packageId": "Azure.AI.OpenAI",
+    "title": "Azure.AI.OpenAI",
+    "version": "2.1.0",
+    "description": "Azure OpenAI's official extension package for using OpenAI's .NET library with the Azure OpenAI Service.",
+    "url": "https://www.nuget.org/packages/Azure.AI.OpenAI",
+    "installCommand": "dotnet add package Azure.AI.OpenAI",
+    "totalDownloads": 68317915,
+    "versionCount": 2,
+    "verifiedOwner": true,
+    "owners": [
+      "azure-sdk",
+      "Microsoft"
+    ],
+    "authors": [
+      "Microsoft"
+    ],
+    "packageTypes": [
+      "Dependency"
+    ],
+    "tags": [
+      "Microsoft",
+      "Azure",
+      "OpenAI"
+    ],
+    "projectUrl": "https://github.com/Azure/azure-sdk-for-net/blob/Azure.AI.OpenAI_2.1.0/sdk/openai/Azure.AI.OpenAI/README.md",
+    "repositoryUrl": "https://github.com/Azure/azure-sdk-for-net/blob/Azure.AI.OpenAI_2.1.0/sdk/openai/Azure.AI.OpenAI/README.md",
+    "license": "MIT",
+    "licenseUrl": "https://www.nuget.org/packages/Azure.AI.OpenAI/2.1.0/license",
+    "lastPublished": "2024-12-06",
+    "targetFrameworks": [
+      ".NETStandard2.0"
+    ],
+    "deprecated": false,
+    "deprecationReasons": [],
+    "hasVulnerabilities": false,
+    "iconUrl": "https://api.nuget.org/v3-flatcontainer/azure.ai.openai/2.1.0/icon",
+    "query": "openai"
+  },
+  {
+    "packageId": "Microsoft.Extensions.AI.OpenAI",
+    "title": "Microsoft.Extensions.AI.OpenAI",
+    "version": "11.0.1",
+    "description": "Implementation of generative AI abstractions for OpenAI-compatible endpoints.",
+    "url": "https://www.nuget.org/packages/Microsoft.Extensions.AI.OpenAI",
+    "installCommand": "dotnet add package Microsoft.Extensions.AI.OpenAI",
+    "totalDownloads": 34888048,
+    "versionCount": 18,
+    "verifiedOwner": true,
+    "owners": [
+      "dotnetframework",
+      "Microsoft"
+    ],
+    "authors": [
+      "Microsoft"
+    ],
+    "packageTypes": [
+      "Dependency"
+    ],
+    "tags": [],
+    "projectUrl": "https://dot.net/",
+    "repositoryUrl": null,
+    "license": "MIT",
+    "licenseUrl": "https://www.nuget.org/packages/Microsoft.Extensions.AI.OpenAI/11.0.1/license",
+    "lastPublished": "2026-11-21",
+    "targetFrameworks": [
+      "net10.0",
+      "net11.0",
+      ".NETFramework4.6.2",
+      "net8.0",
+      "net9.0",
+      ".NETStandard2.0"
+    ],
+    "deprecated": false,
+    "deprecationReasons": [],
+    "hasVulnerabilities": false,
+    "iconUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.ai.openai/11.0.1/icon",
+    "query": "openai"
+  }
+]
